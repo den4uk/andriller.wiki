@@ -10,7 +10,7 @@ First, select the [Output] directory where you wish extraction data to be saved 
 
 Note 1: Android version 4.2.2+ requires to authorise the PC to accept RSA fingerprint. Please do so, and tick the box to remember for future.
 
-Note 2: Devices with Superuser or SuperSU App require to authorise root access from an unlocked screen. Please grand permissions if requested.
+Note 2: Devices with Superuser or SuperSU App require to authorise root access from an unlocked screen. Please grant permissions if requested.
 
 ## Data Parsing
 Folder Structure This will parse folder structures from Android filesystems and will produce Andriller style reports. These could be exports of filesystem from raw image files, or from 'adb pull /data' extractions, or unpacked '.tar' files content.
